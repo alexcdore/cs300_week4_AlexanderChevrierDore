@@ -1,0 +1,117 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #bdeeff;
+  background-image: linear-gradient(#bdeeff, #eefcff 55%, #dff7ff);
+  text-align: center;
+}
+
+.game {
+  width: 780px;
+  margin: 0 auto;
+  padding: 25px 0;
+}
+
+.title {
+  display: block;
+  width: 500px;
+  max-width: 90%;
+  margin: 0 auto 10px;
+}
+
+.directions {
+  width: 600px;
+  margin: 0 auto 20px;
+  padding: 12px;
+  color: #24576b;
+  background-color: white;
+  border: 3px solid #6db7d3;
+  border-radius: 12px;
+  font-size: 18px;
+}
+
+.board {
+  width: 660px;
+  margin: 0 auto;
+  padding: 15px;
+  overflow: auto;
+}
+
+.mound {
+  float: left;
+  width: 200px;
+  height: 200px;
+  margin: 10px;
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  background-size: contain;
+  cursor: pointer;
+}
+
+.one {
+  background-image: url("images/mound_1.png");
+}
+.one:hover {
+  background-image: url("images/penguin_1.png");
+}
+
+.two {
+  background-image: url("images/mound_2.png");
+}
+.two:hover {
+  background-image: url("images/penguin_2.png");
+}
+
+.three {
+  background-image: url("images/mound_3.png");
+}
+.three:hover {
+  background-image: url("images/penguin_3.png");
+}
+
+.four {
+  background-image: url("images/mound_4.png");
+}
+.four:hover {
+  background-image: url("images/penguin_4.png");
+}
+
+.five {
+  background-image: url("images/mound_5.png");
+}
+.five:hover {
+  background-image: url("images/yeti.png");
+}
+
+.six {
+  background-image: url("images/mound_6.png");
+}
+.six:hover {
+  background-image: url("images/penguin_5.png");
+}
+
+.seven {
+  background-image: url("images/mound_7.png");
+}
+.seven:hover {
+  background-image: url("images/penguin_6.png");
+}
+
+.eight {
+  background-image: url("images/mound_8.png");
+}
+.eight:hover {
+  background-image: url("images/penguin_7.png");
+}
+
+.nine {
+  background-image: url("images/mound_9.png");
+}
+.nine:hover {
+  background-image: url("images/penguin_8.png");
+}

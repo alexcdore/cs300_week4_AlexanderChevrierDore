@@ -1,0 +1,211 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #202638;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.page {
+  width: 900px;
+  margin: 25px auto;
+  background-color: #f7efe2;
+  padding: 25px;
+  border: 8px double #3b2c20;
+}
+
+header {
+  text-align: center;
+  color: #3b2c20;
+}
+
+header h1 {
+  font-size: 44px;
+  margin-bottom: 5px;
+}
+
+.canvas {
+  position: relative;
+  width: 800px;
+  height: 500px;
+  margin: 25px auto;
+  overflow: hidden;
+  border: 6px solid #6b4f36;
+  background: linear-gradient(#83c5f7 0%, #cfefff 62%, #73b95c 62%, #4f9b43 100%);
+}
+
+.sun {
+  position: absolute;
+  width: 90px;
+  height: 90px;
+  right: 55px;
+  top: 45px;
+  background-color: #ffd45a;
+  border-radius: 50%;
+  border: 4px solid #f6a800;
+}
+
+.cloud {
+  position: absolute;
+  width: 130px;
+  height: 50px;
+  background-color: white;
+  border-radius: 40px;
+}
+
+.cloud::before,
+.cloud::after {
+  content: "";
+  position: absolute;
+  background-color: white;
+  border-radius: 50%;
+}
+
+.cloud::before {
+  width: 65px;
+  height: 65px;
+  left: 20px;
+  top: -25px;
+}
+
+.cloud::after {
+  width: 75px;
+  height: 75px;
+  right: 18px;
+  top: -35px;
+}
+
+.cloud-one {
+  left: 80px;
+  top: 80px;
+}
+
+.cloud-two {
+  left: 330px;
+  top: 55px;
+}
+
+.mountain {
+  position: absolute;
+  bottom: 190px;
+  width: 0;
+  height: 0;
+  border-left: 170px solid transparent;
+  border-right: 170px solid transparent;
+  border-bottom: 260px solid #6d7780;
+}
+
+.mountain-left {
+  left: 80px;
+}
+
+.mountain-right {
+  left: 280px;
+  border-bottom-color: #5c6872;
+}
+
+.ground {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 190px;
+  background-color: #3f8d3b;
+  border-top: 5px solid #2e6d2b;
+}
+
+.house {
+  position: absolute;
+  left: 315px;
+  bottom: 80px;
+  width: 190px;
+  height: 135px;
+  background-color: #d98245;
+  border: 5px solid #5d3925;
+  z-index: 3;
+}
+
+.roof {
+  position: absolute;
+  left: -25px;
+  top: -85px;
+  width: 0;
+  height: 0;
+  border-left: 115px solid transparent;
+  border-right: 115px solid transparent;
+  border-bottom: 85px solid #7d2d2d;
+}
+
+.door {
+  position: absolute;
+  left: 73px;
+  bottom: 0;
+  width: 45px;
+  height: 75px;
+  background-color: #4f2f1c;
+  border: 3px solid #2b190f;
+}
+
+.window {
+  position: absolute;
+  top: 35px;
+  width: 40px;
+  height: 35px;
+  background-color: #f7e7a4;
+  border: 3px solid #2b190f;
+}
+
+.window-left {
+  left: 25px;
+}
+
+.window-right {
+  right: 25px;
+}
+
+.tree {
+  position: absolute;
+  bottom: 65px;
+  width: 36px;
+  height: 120px;
+  background-color: #6b3e1f;
+  z-index: 2;
+}
+
+.tree span {
+  position: absolute;
+  left: -45px;
+  top: -90px;
+  width: 125px;
+  height: 125px;
+  background-color: #1f6b36;
+  border-radius: 50%;
+  border: 4px solid #155025;
+}
+
+.tree-one {
+  left: 110px;
+}
+
+.tree-two {
+  right: 115px;
+}
+
+.description {
+  color: #3b2c20;
+  line-height: 1.6;
+  border: 3px solid #6b4f36;
+  padding: 18px;
+  background-color: white;
+}
+
+.float-note {
+  float: right;
+  width: 240px;
+  background-color: #ffe8a3;
+  border: 2px solid #a87914;
+  padding: 12px;
+  margin: 0 0 12px 18px;
+  font-weight: bold;
+}
